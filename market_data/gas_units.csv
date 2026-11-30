@@ -1,0 +1,600 @@
+Plant Code,Plant Name,Generator ID,Technology,type,chp,capacity_mw,heat_rate,heat_rate_source,Operating Year
+246.0,Humboldt Bay,IC1,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC10,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC2,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC3,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2011.0
+246.0,Humboldt Bay,IC4,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC5,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC6,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC7,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC8,Natural Gas Internal Combustion Engine,IC,False,16.3,8689.804756966765,EIA-923,2010.0
+246.0,Humboldt Bay,IC9,Natural Gas Internal Combustion Engine,IC,False,16.7,8689.804756966765,EIA-923,2010.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,CT1A,Natural Gas Fired Combined Cycle,CC,False,165.0,7222.935290858513,EIA-923,2002.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,CT1B,Natural Gas Fired Combined Cycle,CC,False,165.0,7222.935290858513,EIA-923,2002.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,CT2A,Natural Gas Fired Combined Cycle,CC,False,165.0,7222.935290858513,EIA-923,2002.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,CT2B,Natural Gas Fired Combined Cycle,CC,False,165.0,7222.935290858513,EIA-923,2002.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,ST1,Natural Gas Fired Combined Cycle,CC,False,180.0,7222.935290858513,EIA-923,2002.0
+260.0,Dynegy Moss Landing Power Plant Hybrid,ST2,Natural Gas Fired Combined Cycle,CC,False,180.0,7222.935290858513,EIA-923,2002.0
+315.0,AES Alamitos LLC,3,Natural Gas Steam Turbine,ST,False,327.0,13417.325346471483,EIA-923,1961.0
+315.0,AES Alamitos LLC,4,Natural Gas Steam Turbine,ST,False,335.0,13417.325346471483,EIA-923,1962.0
+315.0,AES Alamitos LLC,5,Natural Gas Steam Turbine,ST,False,480.0,13417.325346471483,EIA-923,1964.0
+335.0,AES Huntington Beach LLC,2,Natural Gas Steam Turbine,ST,False,225.8,12248.103309120259,EIA-923,1958.0
+341.0,Long Beach Generation,CT1,Natural Gas Fired Combustion Turbine,CT,False,65.0,10500.0,default,1976.0
+341.0,Long Beach Generation,CT2,Natural Gas Fired Combustion Turbine,CT,False,65.0,10500.0,default,1976.0
+341.0,Long Beach Generation,CT3,Natural Gas Fired Combustion Turbine,CT,False,65.0,10500.0,default,1976.0
+341.0,Long Beach Generation,CT4,Natural Gas Fired Combustion Turbine,CT,False,65.0,10500.0,default,1976.0
+350.0,Ormond Beach,1,Natural Gas Steam Turbine,ST,False,741.0,11000.0,default,1971.0
+350.0,Ormond Beach,2,Natural Gas Steam Turbine,ST,False,750.0,11000.0,default,1973.0
+358.0,Mountainview Generating Station,MV3A,Natural Gas Fired Combined Cycle,CC,False,156.0,7839.114030316494,EIA-923,2005.0
+358.0,Mountainview Generating Station,MV3B,Natural Gas Fired Combined Cycle,CC,False,156.0,7839.114030316494,EIA-923,2005.0
+358.0,Mountainview Generating Station,MV3C,Natural Gas Fired Combined Cycle,CC,False,197.0,7839.114030316494,EIA-923,2005.0
+358.0,Mountainview Generating Station,MV4A,Natural Gas Fired Combined Cycle,CC,False,156.0,7839.114030316494,EIA-923,2006.0
+358.0,Mountainview Generating Station,MV4B,Natural Gas Fired Combined Cycle,CC,False,156.0,7839.114030316494,EIA-923,2006.0
+358.0,Mountainview Generating Station,MV4C,Natural Gas Fired Combined Cycle,CC,False,197.0,7839.114030316494,EIA-923,2006.0
+422.0,Glenarm,GT1,Natural Gas Fired Combustion Turbine,CT,False,22.0,13801.592654288384,EIA-923,1976.0
+422.0,Glenarm,GT2,Natural Gas Fired Combustion Turbine,CT,False,22.0,13801.592654288384,EIA-923,1976.0
+422.0,Glenarm,GT3,Natural Gas Fired Combustion Turbine,CT,False,47.2,13801.592654288384,EIA-923,2004.0
+422.0,Glenarm,GT4,Natural Gas Fired Combustion Turbine,CT,False,47.2,13801.592654288384,EIA-923,2004.0
+422.0,Glenarm,GT5,Natural Gas Fired Combined Cycle,CC,False,68.0,7200.0,default,2016.0
+422.0,Glenarm,ST1,Natural Gas Fired Combined Cycle,CC,False,16.0,7200.0,default,2016.0
+7231.0,Gianera,1,Natural Gas Fired Combustion Turbine,CT,False,24.8,10500.0,default,1987.0
+7231.0,Gianera,2,Natural Gas Fired Combustion Turbine,CT,False,24.8,10500.0,default,1986.0
+7449.0,Combustion Turbine Project No 2,NA1,Natural Gas Fired Combustion Turbine,CT,False,49.3,10500.0,default,1996.0
+7450.0,Alameda,1,Natural Gas Fired Combustion Turbine,CT,False,24.9,10500.0,default,1986.0
+7450.0,Alameda,2,Natural Gas Fired Combustion Turbine,CT,False,24.9,10500.0,default,1986.0
+7451.0,Lodi,1,Natural Gas Fired Combustion Turbine,CT,False,25.2,10500.0,default,1986.0
+8076.0,Ellwood,01,Natural Gas Fired Combustion Turbine,CT,False,54.0,10500.0,default,1974.0
+10034.0,Gilroy Power Plant,GEN1,Natural Gas Fired Combined Cycle,CC,True,72.0,7589.072282299374,EIA-923,1987.0
+10034.0,Gilroy Power Plant,GEN2,Natural Gas Fired Combined Cycle,CC,True,29.0,7589.072282299374,EIA-923,1987.0
+10042.0,Kaweah Delta District Hospital,KDHT1,Natural Gas Fired Combustion Turbine,CT,False,3.5,10500.0,default,2008.0
+10115.0,Grossmont Hospital,GEN3,Natural Gas Fired Combustion Turbine,CT,True,4.2,10500.0,default,2016.0
+10156.0,Fresno Cogen Partners,GEN3,Natural Gas Fired Combustion Turbine,CT,False,18.6,9796.331435800126,EIA-923,2001.0
+10156.0,Fresno Cogen Partners,GEN4,Natural Gas Fired Combustion Turbine,CT,True,52.2,9796.331435800126,EIA-923,2004.0
+10169.0,Carson Cogeneration,GEN1,Natural Gas Fired Combined Cycle,CC,False,41.3,7200.0,default,1989.0
+10169.0,Carson Cogeneration,GEN2,Natural Gas Fired Combined Cycle,CC,False,8.0,7200.0,default,1990.0
+10175.0,Childrens Hospital,1711,Natural Gas Fired Combustion Turbine,CT,True,4.8,9269.855702708044,EIA-923,2004.0
+10206.0,Loma Linda University Cogen,GEN1,Natural Gas Fired Combustion Turbine,CT,True,4.8,10500.0,default,1989.0
+10206.0,Loma Linda University Cogen,GEN2,Natural Gas Fired Combustion Turbine,CT,True,4.8,10500.0,default,1989.0
+10213.0,El Segundo Cogen,GEN1,Natural Gas Fired Combined Cycle,CC,True,38.7,7200.0,default,1987.0
+10213.0,El Segundo Cogen,GEN2,Natural Gas Fired Combined Cycle,CC,True,38.7,7200.0,default,1987.0
+10213.0,El Segundo Cogen,GEN5,Natural Gas Fired Combined Cycle,CC,True,39.2,7200.0,default,1996.0
+10213.0,El Segundo Cogen,GEN6,Natural Gas Fired Combined Cycle,CC,True,9.1,7200.0,default,1996.0
+10213.0,El Segundo Cogen,GEN7,Natural Gas Fired Combined Cycle,CC,True,40.7,7200.0,default,2013.0
+10213.0,El Segundo Cogen,GEN8,Natural Gas Fired Combined Cycle,CC,False,5.2,7200.0,default,2013.0
+10262.0,California Institute of Technology,GEN6,Natural Gas Fired Combined Cycle,CC,True,9.0,7200.0,default,2003.0
+10262.0,California Institute of Technology,GEN7,Natural Gas Fired Combined Cycle,CC,True,2.1,7200.0,default,2003.0
+10294.0,King City Power Plant,GTG,Natural Gas Fired Combined Cycle,CC,True,80.0,7838.185037262733,EIA-923,1989.0
+10294.0,King City Power Plant,STG,Natural Gas Fired Combined Cycle,CC,True,35.0,7838.185037262733,EIA-923,1989.0
+10342.0,Marathon Bay Area Cogen,TG1,Natural Gas Fired Combined Cycle,CC,True,35.0,6288.114766005663,EIA-923,1987.0
+10342.0,Marathon Bay Area Cogen,TG2,Natural Gas Fired Combined Cycle,CC,True,35.0,6288.114766005663,EIA-923,1987.0
+10342.0,Marathon Bay Area Cogen,TG3,Natural Gas Fired Combined Cycle,CC,True,33.5,6288.114766005663,EIA-923,1987.0
+10349.0,Greenleaf 2 Power Plant,GEN1,Natural Gas Fired Combustion Turbine,CT,True,49.5,10500.0,default,1989.0
+10350.0,Greenleaf 1,CTGA,Natural Gas Fired Combustion Turbine,CT,False,30.0,10500.0,default,2022.0
+10350.0,Greenleaf 1,CTGB,Natural Gas Fired Combustion Turbine,CT,False,30.0,10500.0,default,2022.0
+10405.0,Kingsburg Cogen,GEN1,Natural Gas Fired Combined Cycle,CC,True,22.0,7200.0,default,1990.0
+10405.0,Kingsburg Cogen,GEN2,Natural Gas Fired Combined Cycle,CC,True,11.8,7200.0,default,1990.0
+10427.0,New-Indy Ontario Mill,GEN2,Natural Gas Fired Combustion Turbine,CT,False,14.7,11582.094308863367,EIA-923,2019.0
+10427.0,New-Indy Ontario Mill,GEN3,Natural Gas Fired Combustion Turbine,CT,False,14.7,11582.094308863367,EIA-923,2019.0
+10496.0,Kern River Cogeneration,GTAG,Natural Gas Fired Combustion Turbine,CT,True,72.0,10500.0,default,1985.0
+10496.0,Kern River Cogeneration,GTBG,Natural Gas Fired Combustion Turbine,CT,True,72.0,10500.0,default,1985.0
+10496.0,Kern River Cogeneration,GTCG,Natural Gas Fired Combustion Turbine,CT,True,72.0,10500.0,default,1985.0
+10496.0,Kern River Cogeneration,GTDG,Natural Gas Fired Combustion Turbine,CT,True,72.0,10500.0,default,1985.0
+10501.0,Mid-Set Cogeneration,K100,Natural Gas Fired Combustion Turbine,CT,True,36.0,10500.0,default,1989.0
+10548.0,San Jose Cogeneration,GEN1,Natural Gas Fired Combustion Turbine,CT,True,5.6,9121.517689283883,EIA-923,1984.0
+10649.0,Bear Mountain Limited,GEN1,Natural Gas Fired Combustion Turbine,CT,True,46.0,10500.0,default,1995.0
+10650.0,Badger Creek Limited,GEN1,Natural Gas Fired Combustion Turbine,CT,True,46.0,10500.0,default,1991.0
+10677.0,CES Placerita Power Plant,UNT2,Natural Gas Fired Combined Cycle,CC,False,46.0,7200.0,default,1988.0
+10677.0,CES Placerita Power Plant,UNT3,Natural Gas Fired Combined Cycle,CC,False,23.0,7200.0,default,1988.0
+10685.0,Westend Facility,PINA,Natural Gas Fired Combustion Turbine,CT,True,15.0,10500.0,default,1969.0
+10720.0,Kyocera International Inc.(San Diego),0287,Natural Gas Internal Combustion Engine,IC,True,1.7,10674.713733498651,EIA-923,2012.0
+10720.0,Kyocera International Inc.(San Diego),0333,Natural Gas Internal Combustion Engine,IC,True,2.1,10674.713733498651,EIA-923,2012.0
+10776.0,E F Oxnard Energy Facility,GTG,Natural Gas Fired Combustion Turbine,CT,False,48.5,10443.35812964931,EIA-923,1990.0
+50003.0,Chalk Cliff Limited,GEN1,Natural Gas Fired Combustion Turbine,CT,True,46.0,10500.0,default,1990.0
+50061.0,San Diego State University,GEN2,Natural Gas Fired Combined Cycle,CC,True,4.5,6980.185067620861,EIA-923,2002.0
+50061.0,San Diego State University,GEN3,Natural Gas Fired Combined Cycle,CC,True,4.5,6980.185067620861,EIA-923,2002.0
+50061.0,San Diego State University,GEN4,Natural Gas Fired Combined Cycle,CC,True,2.1,6980.185067620861,EIA-923,2002.0
+50064.0,University of California Santa Cruz,003,Natural Gas Fired Combustion Turbine,CT,True,4.4,10500.0,default,2015.0
+50089.0,Univ of San Francisco Cogen,S-17,Natural Gas Internal Combustion Engine,IC,True,1.4,9500.0,default,1987.0
+50115.0,US Borax,GEN1,Natural Gas Fired Combustion Turbine,CT,True,39.0,10500.0,default,1984.0
+50131.0,Coalinga Cogeneration,K100,Natural Gas Fired Combustion Turbine,CT,True,36.0,10500.0,default,1991.0
+50134.0,Sycamore Cogeneration,GTAG,Natural Gas Fired Combustion Turbine,CT,True,75.0,10500.0,default,1987.0
+50134.0,Sycamore Cogeneration,GTBG,Natural Gas Fired Combustion Turbine,CT,True,75.0,10500.0,default,1987.0
+50134.0,Sycamore Cogeneration,GTCG,Natural Gas Fired Combustion Turbine,CT,True,75.0,10500.0,default,1987.0
+50134.0,Sycamore Cogeneration,GTDG,Natural Gas Fired Combustion Turbine,CT,True,75.0,10500.0,default,1987.0
+50170.0,Berry Cogen,GEN1,Natural Gas Fired Combustion Turbine,CT,True,35.0,10500.0,default,1986.0
+50216.0,Watson Cogeneration,GN91,Natural Gas Fired Combined Cycle,CC,True,82.0,7200.0,default,1988.0
+50216.0,Watson Cogeneration,GN92,Natural Gas Fired Combined Cycle,CC,True,82.0,7200.0,default,1988.0
+50216.0,Watson Cogeneration,GN93,Natural Gas Fired Combined Cycle,CC,True,82.0,7200.0,default,1988.0
+50216.0,Watson Cogeneration,GN94,Natural Gas Fired Combined Cycle,CC,True,82.0,7200.0,default,1987.0
+50216.0,Watson Cogeneration,GN95,Natural Gas Fired Combined Cycle,CC,True,35.0,7200.0,default,1988.0
+50216.0,Watson Cogeneration,GN96,Natural Gas Fired Combined Cycle,CC,True,35.0,7200.0,default,1987.0
+50234.0,San Antonio Regional Hospital,2074,Natural Gas Internal Combustion Engine,IC,True,0.9,12419.066300510003,EIA-923,1985.0
+50234.0,San Antonio Regional Hospital,2075,Natural Gas Internal Combustion Engine,IC,True,0.9,12419.066300510003,EIA-923,1985.0
+50234.0,San Antonio Regional Hospital,2076,Natural Gas Internal Combustion Engine,IC,True,0.9,12419.066300510003,EIA-923,2001.0
+50270.0,Santa Ynez Facility,GTG1,Natural Gas Fired Combined Cycle,CC,True,40.2,7200.0,default,1993.0
+50270.0,Santa Ynez Facility,STG1,Natural Gas Fired Combined Cycle,CC,True,8.9,7200.0,default,1993.0
+50299.0,AltaGas Ripon Energy Inc.,GEN1,Natural Gas Fired Combustion Turbine,CT,False,46.1,10219.565217391304,EIA-923,1988.0
+50464.0,Oxnard,GEN1,Natural Gas Fired Combustion Turbine,CT,True,22.4,10500.0,default,1982.0
+50464.0,Oxnard,GEN2,Natural Gas Fired Combustion Turbine,CT,True,48.5,10500.0,default,1989.0
+50493.0,Double C Generation Limited Partnership,DC1,Natural Gas Fired Combustion Turbine,CT,False,23.0,10624.19470293486,EIA-923,1989.0
+50493.0,Double C Generation Limited Partnership,DC2,Natural Gas Fired Combustion Turbine,CT,False,23.0,10624.19470293486,EIA-923,1989.0
+50494.0,Kern Front Limited,KF1,Natural Gas Fired Combustion Turbine,CT,False,23.0,10517.456817346563,EIA-923,1989.0
+50494.0,Kern Front Limited,KF2,Natural Gas Fired Combustion Turbine,CT,False,23.0,10517.456817346563,EIA-923,1989.0
+50495.0,High Sierra Limited,HS1,Natural Gas Fired Combustion Turbine,CT,True,23.0,9617.188898836168,EIA-923,1989.0
+50495.0,High Sierra Limited,HS2,Natural Gas Fired Combustion Turbine,CT,True,23.0,9617.188898836168,EIA-923,1989.0
+50537.0,SRI International Cogen Project,GEN1,Natural Gas Fired Combustion Turbine,CT,True,5.6,10500.0,default,1987.0
+50540.0,BP Carson Refinery,GEN2,Natural Gas Steam Turbine,ST,False,1.5,11000.0,default,1982.0
+50541.0,Harbor Cogen,GEN1,Natural Gas Fired Combined Cycle,CC,False,80.8,7200.0,default,1988.0
+50541.0,Harbor Cogen,ST1,Natural Gas Fired Combined Cycle,CC,False,9.9,7200.0,default,2001.0
+50541.0,Harbor Cogen,ST2,Natural Gas Fired Combined Cycle,CC,False,11.0,7200.0,default,2001.0
+50610.0,Saint Johns Health Center,01,Natural Gas Fired Combustion Turbine,CT,True,1.0,10500.0,default,1992.0
+50612.0,McKittrick Limited,GEN1,Natural Gas Fired Combustion Turbine,CT,True,46.0,10500.0,default,1991.0
+50622.0,Berry Cogen Tanne Hills 18,GEN1,Natural Gas Fired Combustion Turbine,CT,True,8.0,10500.0,default,1986.0
+50622.0,Berry Cogen Tanne Hills 18,GEN2,Natural Gas Fired Combustion Turbine,CT,True,8.0,10500.0,default,1986.0
+50674.0,Municipal Cogen Plant,GEN1A,Natural Gas Internal Combustion Engine,IC,True,1.2,9746.87600128164,EIA-923,2015.0
+50748.0,Agnews Power Plant,GEN1,Natural Gas Fired Combined Cycle,CC,False,21.0,7200.0,default,1990.0
+50748.0,Agnews Power Plant,GEN2,Natural Gas Fired Combined Cycle,CC,False,7.0,7200.0,default,1990.0
+50750.0,Coalinga Cogeneration Facility,GEN1,Natural Gas Fired Combustion Turbine,CT,True,3.2,10500.0,default,1988.0
+50750.0,Coalinga Cogeneration Facility,GEN2,Natural Gas Fired Combustion Turbine,CT,True,3.2,10500.0,default,1988.0
+50751.0,Southeast Kern River Cogen,GTG1,Natural Gas Fired Combustion Turbine,CT,True,20.8,10500.0,default,1989.0
+50751.0,Southeast Kern River Cogen,GTG2,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1989.0
+50751.0,Southeast Kern River Cogen,GTG3,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1989.0
+50752.0,South Belridge Cogeneration Facility,GEN1,Natural Gas Fired Combustion Turbine,CT,True,19.0,10500.0,default,1985.0
+50752.0,South Belridge Cogeneration Facility,GEN2,Natural Gas Fired Combustion Turbine,CT,True,19.0,10500.0,default,1985.0
+50752.0,South Belridge Cogeneration Facility,GEN3,Natural Gas Fired Combustion Turbine,CT,True,19.0,10500.0,default,1986.0
+50849.0,PE Berkeley,GEN1,Natural Gas Fired Combined Cycle,CC,True,22.0,7200.0,default,1987.0
+50849.0,PE Berkeley,GEN2,Natural Gas Fired Combined Cycle,CC,True,2.0,7200.0,default,1987.0
+50850.0,CamChino Leasing LLC,GEN1,Natural Gas Fired Combined Cycle,CC,True,22.5,6976.88679245283,EIA-923,1987.0
+50850.0,CamChino Leasing LLC,GEN2,Natural Gas Fired Combined Cycle,CC,True,6.5,6976.88679245283,EIA-923,1987.0
+50851.0,CSUCI Site Authority,GEN1,Natural Gas Fired Combined Cycle,CC,True,21.5,7200.0,default,1988.0
+50851.0,CSUCI Site Authority,GEN2,Natural Gas Fired Combined Cycle,CC,True,6.8,7200.0,default,1988.0
+50864.0,Sargent Canyon Cogeneration,K100,Natural Gas Fired Combustion Turbine,CT,True,30.0,10500.0,default,1991.0
+50865.0,Salinas River Cogeneration,K100,Natural Gas Fired Combustion Turbine,CT,True,33.0,10500.0,default,1991.0
+50963.0,Naval Hospital Medical Center,4TG,Natural Gas Fired Combustion Turbine,CT,True,4.4,10500.0,default,2003.0
+50985.0,Solano County Cogen Plant,3163,Natural Gas Internal Combustion Engine,IC,True,1.0,8375.714467166265,EIA-923,1989.0
+50985.0,Solano County Cogen Plant,3164,Natural Gas Internal Combustion Engine,IC,True,0.4,8375.714467166265,EIA-923,1989.0
+50985.0,Solano County Cogen Plant,3165,Natural Gas Internal Combustion Engine,IC,True,1.4,8375.714467166265,EIA-923,2004.0
+52076.0,McKittrick Cogen,UNIT1,Natural Gas Fired Combustion Turbine,CT,True,4.8,12140.274375306224,EIA-923,2012.0
+52076.0,McKittrick Cogen,UNIT2,Natural Gas Fired Combustion Turbine,CT,True,4.8,12140.274375306224,EIA-923,2012.0
+52077.0,Lost Hills Cogeneration Plant,GEN5,Natural Gas Fired Combustion Turbine,CT,True,2.7,8139.028920137967,EIA-923,1985.0
+52077.0,Lost Hills Cogeneration Plant,GEN6,Natural Gas Fired Combustion Turbine,CT,True,2.7,8139.028920137967,EIA-923,1985.0
+52078.0,North Midway Cogen,GEN7,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1986.0
+52078.0,North Midway Cogen,GEN8,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1986.0
+52078.0,North Midway Cogen,GEN9,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1986.0
+52081.0,Cymric 31X Cogen,TG1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1988.0
+52081.0,Cymric 31X Cogen,TG2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1988.0
+52082.0,Cymric 6Z Cogen,TG1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1986.0
+52082.0,Cymric 6Z Cogen,TG2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1986.0
+52083.0,Coalinga 6C Cogen,TG1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1989.0
+52083.0,Coalinga 6C Cogen,TG2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1989.0
+52085.0,Taft 26C Cogen,TG1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52085.0,Taft 26C Cogen,TG2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52085.0,Taft 26C Cogen,TG3,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52085.0,Taft 26C Cogen,TG4,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52086.0,Coalinga 25D Cogen,TG1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1986.0
+52086.0,Coalinga 25D Cogen,TG2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1986.0
+52086.0,Coalinga 25D Cogen,TG3,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1987.0
+52086.0,Coalinga 25D Cogen,TG4,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1987.0
+52096.0,Berry Placerita Cogen,GEN1,Natural Gas Fired Combustion Turbine,CT,True,20.0,10500.0,default,1990.0
+52096.0,Berry Placerita Cogen,GEN2,Natural Gas Fired Combustion Turbine,CT,True,20.0,10500.0,default,1990.0
+52104.0,Cymric 36W Cogen,GEN1,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52104.0,Cymric 36W Cogen,GEN2,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52104.0,Cymric 36W Cogen,GEN3,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52104.0,Cymric 36W Cogen,GEN4,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,1982.0
+52107.0,Kern River Eastridge Cogen,101A,Natural Gas Fired Combustion Turbine,CT,True,20.8,10500.0,default,1988.0
+52107.0,Kern River Eastridge Cogen,101B,Natural Gas Fired Combustion Turbine,CT,True,20.8,10500.0,default,1988.0
+52109.0,Richmond Cogen,GEN1,Natural Gas Fired Combined Cycle,CC,True,50.0,7200.0,default,1992.0
+52109.0,Richmond Cogen,GEN2,Natural Gas Fired Combined Cycle,CC,True,50.0,7200.0,default,1992.0
+52109.0,Richmond Cogen,GEN5,Natural Gas Fired Combined Cycle,CC,False,30.4,7200.0,default,2006.0
+52147.0,CP Kelco San Diego Plant,GEN1,Natural Gas Fired Combustion Turbine,CT,True,9.2,10500.0,default,1983.0
+52147.0,CP Kelco San Diego Plant,GEN2,Natural Gas Fired Combustion Turbine,CT,True,9.3,10500.0,default,1983.0
+52147.0,CP Kelco San Diego Plant,GEN3,Natural Gas Fired Combustion Turbine,CT,True,9.3,10500.0,default,1983.0
+52169.0,Midway Sunset Cogen,A,Natural Gas Fired Combustion Turbine,CT,True,73.0,10500.0,default,1989.0
+52169.0,Midway Sunset Cogen,B,Natural Gas Fired Combustion Turbine,CT,True,73.0,10500.0,default,1989.0
+52169.0,Midway Sunset Cogen,C,Natural Gas Fired Combustion Turbine,CT,True,73.0,10500.0,default,1989.0
+52186.0,Yuba City Cogen Partners,GEN1,Natural Gas Fired Combustion Turbine,CT,True,49.9,8166.223857210982,EIA-923,1990.0
+54296.0,Biola University Hybrid,EG-1H,Natural Gas Internal Combustion Engine,IC,True,1.5,9500.0,default,2023.0
+54296.0,Biola University Hybrid,EG-2H,Natural Gas Internal Combustion Engine,IC,True,1.5,9500.0,default,2022.0
+54296.0,Biola University Hybrid,EG3,Natural Gas Internal Combustion Engine,IC,True,1.0,9500.0,default,2002.0
+54410.0,Western Power & Steam Inc,CTG,Natural Gas Fired Combustion Turbine,CT,True,19.6,8734.017331589275,EIA-923,1990.0
+54447.0,Welport Lease Project,TI,Natural Gas Fired Combustion Turbine,CT,True,4.0,10500.0,default,1990.0
+54449.0,Dome Project,T1,Natural Gas Fired Combustion Turbine,CT,True,2.5,10500.0,default,1988.0
+54449.0,Dome Project,T2,Natural Gas Fired Combustion Turbine,CT,True,2.5,10500.0,default,1988.0
+54477.0,"Oroville Cogeneration, LLC",GEN1,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN2,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN3,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN4,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN5,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN6,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54477.0,"Oroville Cogeneration, LLC",GEN7,Natural Gas Internal Combustion Engine,IC,True,1.1,9500.0,default,1990.0
+54749.0,Goal Line LP,CTG,Natural Gas Fired Combined Cycle,CC,True,40.0,7692.172502365824,EIA-923,1994.0
+54749.0,Goal Line LP,STG,Natural Gas Fired Combined Cycle,CC,True,9.4,7692.172502365824,EIA-923,1994.0
+54768.0,Live Oak Limited,GEN1,Natural Gas Fired Combustion Turbine,CT,True,46.0,10500.0,default,1992.0
+54800.0,Saint Agnes Medical Center,9911,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,2001.0
+54800.0,Saint Agnes Medical Center,9929,Natural Gas Fired Combustion Turbine,CT,True,2.7,10500.0,default,2001.0
+54912.0,Martinez Refining,GTG1,Natural Gas Fired Combined Cycle,CC,True,40.0,6713.7386555191815,EIA-923,1995.0
+54912.0,Martinez Refining,GTG2,Natural Gas Fired Combined Cycle,CC,True,40.0,6713.7386555191815,EIA-923,1996.0
+54936.0,Richard J Donovan Correctional Facility,03,Natural Gas Fired Combustion Turbine,CT,True,2.2,10500.0,default,1987.0
+55077.0,Desert Star Energy Center,ED01,Natural Gas Fired Combined Cycle,CC,False,140.0,7839.991040692853,EIA-923,2000.0
+55077.0,Desert Star Energy Center,ED02,Natural Gas Fired Combined Cycle,CC,False,140.0,7839.991040692853,EIA-923,2000.0
+55077.0,Desert Star Energy Center,ED03,Natural Gas Fired Combined Cycle,CC,False,170.0,7839.991040692853,EIA-923,2000.0
+55084.0,Crockett Cogen Project,GE1,Natural Gas Fired Combined Cycle,CC,True,247.0,6138.185043501174,EIA-923,1995.0
+55151.0,La Paloma Generating Plant,GEN1,Natural Gas Fired Combined Cycle,CC,False,253.0,7651.71114605206,EIA-923,2003.0
+55151.0,La Paloma Generating Plant,GEN2,Natural Gas Fired Combined Cycle,CC,False,252.0,7651.71114605206,EIA-923,2003.0
+55151.0,La Paloma Generating Plant,GEN3,Natural Gas Fired Combined Cycle,CC,False,252.0,7651.71114605206,EIA-923,2003.0
+55151.0,La Paloma Generating Plant,GEN4,Natural Gas Fired Combined Cycle,CC,False,253.0,7651.71114605206,EIA-923,2003.0
+55182.0,Sunrise Power LLC,STG,Natural Gas Fired Combined Cycle,CC,False,245.0,7190.043375699439,EIA-923,2003.0
+55182.0,Sunrise Power LLC,X718,Natural Gas Fired Combined Cycle,CC,False,158.0,7190.043375699439,EIA-923,2001.0
+55182.0,Sunrise Power LLC,X719,Natural Gas Fired Combined Cycle,CC,False,158.0,7190.043375699439,EIA-923,2001.0
+55184.0,Aera San Ardo Cogen Facility,UN-B,Natural Gas Fired Combustion Turbine,CT,True,2.8,10500.0,default,1989.0
+55217.0,Los Medanos Energy Center,CTG1,Natural Gas Fired Combined Cycle,CC,True,170.0,6718.34479362424,EIA-923,2001.0
+55217.0,Los Medanos Energy Center,CTG2,Natural Gas Fired Combined Cycle,CC,True,170.0,6718.34479362424,EIA-923,2001.0
+55217.0,Los Medanos Energy Center,STG3,Natural Gas Fired Combined Cycle,CC,True,219.0,6718.34479362424,EIA-923,2001.0
+55295.0,Blythe Energy Inc,CT1,Natural Gas Fired Combined Cycle,CC,False,156.5,7564.163081959724,EIA-923,2003.0
+55295.0,Blythe Energy Inc,CT2,Natural Gas Fired Combined Cycle,CC,False,156.5,7564.163081959724,EIA-923,2003.0
+55295.0,Blythe Energy Inc,ST1,Natural Gas Fired Combined Cycle,CC,False,201.0,7564.163081959724,EIA-923,2003.0
+55333.0,Delta Energy Center,CTG1,Natural Gas Fired Combined Cycle,CC,False,184.0,7201.323406975438,EIA-923,2002.0
+55333.0,Delta Energy Center,CTG2,Natural Gas Fired Combined Cycle,CC,False,183.0,7201.323406975438,EIA-923,2002.0
+55333.0,Delta Energy Center,CTG3,Natural Gas Fired Combined Cycle,CC,False,183.0,7201.323406975438,EIA-923,2002.0
+55333.0,Delta Energy Center,STG1,Natural Gas Fired Combined Cycle,CC,False,292.0,7201.323406975438,EIA-923,2002.0
+55345.0,Otay Mesa Generating Project,1-01,Natural Gas Fired Combined Cycle,CC,False,159.29,7199.394196706306,EIA-923,2009.0
+55345.0,Otay Mesa Generating Project,1-02,Natural Gas Fired Combined Cycle,CC,False,156.58,7199.394196706306,EIA-923,2009.0
+55345.0,Otay Mesa Generating Project,1-03,Natural Gas Fired Combined Cycle,CC,False,276.85,7199.394196706306,EIA-923,2009.0
+55393.0,Metcalf Energy Center,CTG1,Natural Gas Fired Combined Cycle,CC,False,170.0,7596.43576368139,EIA-923,2005.0
+55393.0,Metcalf Energy Center,CTG2,Natural Gas Fired Combined Cycle,CC,False,170.0,7596.43576368139,EIA-923,2005.0
+55393.0,Metcalf Energy Center,STG1,Natural Gas Fired Combined Cycle,CC,False,217.0,7596.43576368139,EIA-923,2005.0
+55400.0,Elk Hills Power LLC,CTG1,Natural Gas Fired Combined Cycle,CC,True,156.0,6486.311397034636,EIA-923,2003.0
+55400.0,Elk Hills Power LLC,CTG2,Natural Gas Fired Combined Cycle,CC,True,156.0,6486.311397034636,EIA-923,2003.0
+55400.0,Elk Hills Power LLC,STG,Natural Gas Fired Combined Cycle,CC,True,213.0,6486.311397034636,EIA-923,2003.0
+55499.0,CalPeak Power Vaca Dixon Peaker Plant,CPP1,Natural Gas Fired Combustion Turbine,CT,False,48.0,10766.949762487406,EIA-923,2002.0
+55508.0,CalPeak Power Panoche Peaker Plant,CPP2,Natural Gas Fired Combustion Turbine,CT,False,48.0,11105.83169739802,EIA-923,2001.0
+55510.0,Border Hybrid Energy Center,CPP4,Natural Gas Fired Combustion Turbine,CT,False,48.0,11193.870826010543,EIA-923,2001.0
+55512.0,Cuyamaca Peak Energy Plant,CPP6,Natural Gas Fired Combustion Turbine,CT,False,48.7,8838.941321296677,EIA-923,2002.0
+55513.0,CalPeak Power Enterprise Peaker Plant,CPP7,Natural Gas Fired Combustion Turbine,CT,False,48.0,11127.838226581247,EIA-923,2001.0
+55518.0,High Desert Power Plant,CTG1,Natural Gas Fired Combined Cycle,CC,False,189.8,7229.973597490412,EIA-923,2003.0
+55518.0,High Desert Power Plant,CTG2,Natural Gas Fired Combined Cycle,CC,False,187.7,7229.973597490412,EIA-923,2003.0
+55518.0,High Desert Power Plant,CTG3,Natural Gas Fired Combined Cycle,CC,False,189.5,7229.973597490412,EIA-923,2003.0
+55518.0,High Desert Power Plant,STG1,Natural Gas Fired Combined Cycle,CC,False,322.2,7229.973597490412,EIA-923,2003.0
+55538.0,Escondido Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,54.0,10043.166807534131,EIA-923,2014.0
+55540.0,Chula Vista Energy Center,GEN1,Natural Gas Fired Combustion Turbine,CT,False,37.2,10500.0,default,2001.0
+55541.0,Indigo Energy Facility,CTG1,Natural Gas Fired Combustion Turbine,CT,False,46.7,10659.30195325008,EIA-923,2001.0
+55541.0,Indigo Energy Facility,CTG2,Natural Gas Fired Combustion Turbine,CT,False,47.6,10659.30195325008,EIA-923,2001.0
+55541.0,Indigo Energy Facility,CTG3,Natural Gas Fired Combustion Turbine,CT,False,48.2,10659.30195325008,EIA-923,2001.0
+55542.0,Larkspur Energy Facility,CTG1,Natural Gas Fired Combustion Turbine,CT,False,45.6,11006.207197160653,EIA-923,2001.0
+55542.0,Larkspur Energy Facility,CTG2,Natural Gas Fired Combustion Turbine,CT,False,46.0,11006.207197160653,EIA-923,2001.0
+55625.0,Creed Energy Center,CT1,Natural Gas Fired Combustion Turbine,CT,False,48.0,10882.03125,EIA-923,2003.0
+55626.0,Lambie Energy Center,CT1,Natural Gas Fired Combustion Turbine,CT,False,46.0,10701.250233252473,EIA-923,2003.0
+55627.0,Goose Haven Energy Center,CT1,Natural Gas Fired Combustion Turbine,CT,False,48.0,10976.262626262625,EIA-923,2003.0
+55656.0,"Pastoria Energy Facility, LLC",CT01,Natural Gas Fired Combined Cycle,CC,False,172.0,7076.6739179911665,EIA-923,2005.0
+55656.0,"Pastoria Energy Facility, LLC",CT02,Natural Gas Fired Combined Cycle,CC,False,172.0,7076.6739179911665,EIA-923,2005.0
+55656.0,"Pastoria Energy Facility, LLC",CT04,Natural Gas Fired Combined Cycle,CC,False,165.0,7076.6739179911665,EIA-923,2005.0
+55656.0,"Pastoria Energy Facility, LLC",ST03,Natural Gas Fired Combined Cycle,CC,False,165.0,7076.6739179911665,EIA-923,2005.0
+55656.0,"Pastoria Energy Facility, LLC",ST05,Natural Gas Fired Combined Cycle,CC,False,83.0,7076.6739179911665,EIA-923,2005.0
+55698.0,Hanford Energy Park Peaker,HEP1,Natural Gas Fired Combustion Turbine,CT,False,45.9,13280.442804428045,EIA-923,2001.0
+55698.0,Hanford Energy Park Peaker,HEP2,Natural Gas Fired Combustion Turbine,CT,False,45.9,13280.442804428045,EIA-923,2001.0
+55748.0,Los Esteros Critical Energy Center,CAG5,Natural Gas Fired Combined Cycle,CC,False,108.0,8845.619572787742,EIA-923,2013.0
+55748.0,Los Esteros Critical Energy Center,CTG1,Natural Gas Fired Combined Cycle,CC,False,49.0,8845.619572787742,EIA-923,2003.0
+55748.0,Los Esteros Critical Energy Center,CTG2,Natural Gas Fired Combined Cycle,CC,False,47.0,8845.619572787742,EIA-923,2003.0
+55748.0,Los Esteros Critical Energy Center,CTG3,Natural Gas Fired Combined Cycle,CC,False,49.0,8845.619572787742,EIA-923,2003.0
+55748.0,Los Esteros Critical Energy Center,CTG4,Natural Gas Fired Combined Cycle,CC,False,47.0,8845.619572787742,EIA-923,2003.0
+55807.0,Henrietta Peaker,HPP1,Natural Gas Fired Combustion Turbine,CT,False,46.3,11083.775185577944,EIA-923,2002.0
+55807.0,Henrietta Peaker,HPP2,Natural Gas Fired Combustion Turbine,CT,False,46.1,11083.775185577944,EIA-923,2002.0
+55810.0,Gilroy Peaking Energy Center,S3,Natural Gas Fired Combustion Turbine,CT,False,48.0,10688.288579747654,EIA-923,2001.0
+55810.0,Gilroy Peaking Energy Center,S4,Natural Gas Fired Combustion Turbine,CT,False,48.0,10688.288579747654,EIA-923,2001.0
+55810.0,Gilroy Peaking Energy Center,S5,Natural Gas Fired Combustion Turbine,CT,False,48.0,10688.288579747654,EIA-923,2002.0
+55811.0,King City Peaking,CTG1,Natural Gas Fired Combustion Turbine,CT,False,44.0,10314.964983413196,EIA-923,2002.0
+55813.0,Yuba City Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,47.0,10551.235542657163,EIA-923,2002.0
+55847.0,Feather River Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,48.0,11460.926479715625,EIA-923,2003.0
+55851.0,Valero Refinery Cogeneration Unit 1,GT 1,Natural Gas Fired Combustion Turbine,CT,True,45.4,10500.0,default,2002.0
+55855.0,Wolfskill Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,47.0,10005.859436175055,EIA-923,2003.0
+55874.0,Wellhead Power Panoche,8,Natural Gas Fired Combustion Turbine,CT,False,56.7,14380.966411314084,EIA-923,1973.0
+55933.0,Tracy Combined Cycle Power Plant,TCC1,Natural Gas Fired Combined Cycle,CC,False,156.2,8329.928553176724,EIA-923,2012.0
+55933.0,Tracy Combined Cycle Power Plant,TPP1,Natural Gas Fired Combined Cycle,CC,False,82.1,8329.928553176724,EIA-923,2003.0
+55933.0,Tracy Combined Cycle Power Plant,TPP2,Natural Gas Fired Combined Cycle,CC,False,81.8,8329.928553176724,EIA-923,2003.0
+55934.0,Century Generating Facility,C1,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55934.0,Century Generating Facility,C2,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55934.0,Century Generating Facility,C3,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55934.0,Century Generating Facility,C4,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55935.0,Drews Generating Facility,D1,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55935.0,Drews Generating Facility,D2,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55935.0,Drews Generating Facility,D3,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55935.0,Drews Generating Facility,D4,Natural Gas Fired Combustion Turbine,CT,False,9.5,10500.0,default,2001.0
+55950.0,Elk Hills Cogen,U1,Natural Gas Fired Combustion Turbine,CT,True,23.3,8379.72158376339,EIA-923,1994.0
+55950.0,Elk Hills Cogen,U2,Natural Gas Fired Combustion Turbine,CT,True,23.3,8379.72158376339,EIA-923,1994.0
+55951.0,Agua Mansa Power Plant,AMP1,Natural Gas Fired Combustion Turbine,CT,False,40.0,10500.0,default,2003.0
+55963.0,Riverview Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,47.0,10438.98460425696,EIA-923,2003.0
+55985.0,Palomar Energy,CTG1,Natural Gas Fired Combined Cycle,CC,False,179.6,7042.547878185784,EIA-923,2005.0
+55985.0,Palomar Energy,CTG2,Natural Gas Fired Combined Cycle,CC,False,179.8,7042.547878185784,EIA-923,2005.0
+55985.0,Palomar Energy,STG,Natural Gas Fired Combined Cycle,CC,False,222.0,7042.547878185784,EIA-923,2006.0
+56026.0,Donald Von Raesfeld Power Plant,CTG1,Natural Gas Fired Combined Cycle,CC,False,50.0,8136.121350581457,EIA-923,2005.0
+56026.0,Donald Von Raesfeld Power Plant,CTG2,Natural Gas Fired Combined Cycle,CC,False,50.0,8136.121350581457,EIA-923,2005.0
+56026.0,Donald Von Raesfeld Power Plant,STG,Natural Gas Fired Combined Cycle,CC,False,47.8,8136.121350581457,EIA-923,2005.0
+56039.0,H. Gonzales,G1,Natural Gas Fired Combustion Turbine,CT,False,5.4,14353.74149659864,EIA-923,1987.0
+56039.0,H. Gonzales,G2,Natural Gas Fired Combustion Turbine,CT,False,5.4,14353.74149659864,EIA-923,1987.0
+56041.0,Malburg,M1,Natural Gas Fired Combined Cycle,CC,False,44.0,8866.922650723498,EIA-923,2005.0
+56041.0,Malburg,M2,Natural Gas Fired Combined Cycle,CC,False,44.0,8866.922650723498,EIA-923,2005.0
+56041.0,Malburg,M3,Natural Gas Fired Combined Cycle,CC,False,51.0,8866.922650723498,EIA-923,2005.0
+56051.0,THUMS,GEN1,Natural Gas Fired Combustion Turbine,CT,False,45.0,13245.279878251771,EIA-923,2003.0
+56080.0,SJ/SC WPCP,EG4,Natural Gas Internal Combustion Engine,IC,True,3.2,8340.629211896801,EIA-923,2020.0
+56080.0,SJ/SC WPCP,EG5,Natural Gas Internal Combustion Engine,IC,True,3.2,8340.629211896801,EIA-923,2020.0
+56080.0,SJ/SC WPCP,EG6,Natural Gas Internal Combustion Engine,IC,True,3.2,8340.629211896801,EIA-923,2020.0
+56080.0,SJ/SC WPCP,EG7,Natural Gas Internal Combustion Engine,IC,True,3.2,8340.629211896801,EIA-923,2020.0
+56090.0,Blacksand Generating Facility,D182,Natural Gas Fired Combustion Turbine,CT,False,2.5,10500.0,default,2000.0
+56090.0,Blacksand Generating Facility,D189,Natural Gas Fired Combustion Turbine,CT,False,3.0,10500.0,default,2000.0
+56090.0,Blacksand Generating Facility,D190,Natural Gas Fired Combustion Turbine,CT,False,0.3,10500.0,default,2012.0
+56090.0,Blacksand Generating Facility,D191,Natural Gas Fired Combustion Turbine,CT,False,0.8,10500.0,default,2025.0
+56090.0,Blacksand Generating Facility,D192,Natural Gas Fired Combustion Turbine,CT,False,0.8,10500.0,default,2025.0
+56143.0,Riverside Energy Resource Center,1,Natural Gas Fired Combustion Turbine,CT,False,50.0,10230.646534709484,EIA-923,2006.0
+56143.0,Riverside Energy Resource Center,2,Natural Gas Fired Combustion Turbine,CT,False,50.0,10230.646534709484,EIA-923,2006.0
+56143.0,Riverside Energy Resource Center,3,Natural Gas Fired Combustion Turbine,CT,False,48.0,10230.646534709484,EIA-923,2011.0
+56143.0,Riverside Energy Resource Center,4,Natural Gas Fired Combustion Turbine,CT,False,48.0,10230.646534709484,EIA-923,2011.0
+56144.0,Springs Generating Station,1,Natural Gas Fired Combustion Turbine,CT,False,10.0,13933.940774487472,EIA-923,2002.0
+56144.0,Springs Generating Station,2,Natural Gas Fired Combustion Turbine,CT,False,10.0,13933.940774487472,EIA-923,2002.0
+56144.0,Springs Generating Station,3,Natural Gas Fired Combustion Turbine,CT,False,10.0,13933.940774487472,EIA-923,2002.0
+56144.0,Springs Generating Station,4,Natural Gas Fired Combustion Turbine,CT,False,10.0,13933.940774487472,EIA-923,2002.0
+56184.0,Red Bluff,IC1,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC10,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC11,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC12,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC13,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC14,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC15,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC16,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC2,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC3,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC4,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC5,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC6,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC7,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC8,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56184.0,Red Bluff,IC9,Natural Gas Internal Combustion Engine,IC,False,2.8,10371.581450653983,EIA-923,2001.0
+56185.0,Chowchilla II,IC1,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC10,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC11,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC12,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC13,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC14,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC15,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC16,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC2,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC3,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC4,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC5,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC6,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC7,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC8,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56185.0,Chowchilla II,IC9,Natural Gas Internal Combustion Engine,IC,False,3.1,10261.892620383187,EIA-923,2001.0
+56232.0,Miramar Energy Facility,1,Natural Gas Fired Combustion Turbine,CT,False,47.0,10324.385740661837,EIA-923,2005.0
+56232.0,Miramar Energy Facility,2,Natural Gas Fired Combustion Turbine,CT,False,47.0,10324.385740661837,EIA-923,2009.0
+56239.0,Malaga Power LLC,GT-1,Natural Gas Fired Combustion Turbine,CT,False,48.0,9770.369400052397,EIA-923,2005.0
+56239.0,Malaga Power LLC,GT-2,Natural Gas Fired Combustion Turbine,CT,False,48.0,9770.369400052397,EIA-923,2005.0
+56346.0,Bear Valley Power Plant,ICE1,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE2,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE3,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE4,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE5,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE6,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56346.0,Bear Valley Power Plant,ICE7,Natural Gas Internal Combustion Engine,IC,False,1.2,9500.0,default,2005.0
+56356.0,Clearwater Power Plant,CT1,Natural Gas Fired Combined Cycle,CC,True,21.0,7417.632099463125,EIA-923,2005.0
+56356.0,Clearwater Power Plant,ST1,Natural Gas Fired Combined Cycle,CC,True,7.0,7417.632099463125,EIA-923,2005.0
+56467.0,Russell City Energy Center,CTG1,Natural Gas Fired Combined Cycle,CC,False,182.0,7383.33078227026,EIA-923,2013.0
+56467.0,Russell City Energy Center,CTG2,Natural Gas Fired Combined Cycle,CC,False,182.0,7383.33078227026,EIA-923,2013.0
+56467.0,Russell City Energy Center,STG1,Natural Gas Fired Combined Cycle,CC,False,241.0,7383.33078227026,EIA-923,2013.0
+56471.0,McGrath Peaker,1,Natural Gas Fired Combustion Turbine,CT,False,49.0,10359.04255319149,EIA-923,2012.0
+56472.0,Grapeland Hybrid,1,Natural Gas Fired Combustion Turbine,CT,False,46.0,10500.0,default,2007.0
+56473.0,Mira Loma Peaker,1,Natural Gas Fired Combustion Turbine,CT,False,49.0,10500.0,default,2007.0
+56474.0,Barre Peaker,1,Natural Gas Fired Combustion Turbine,CT,False,49.0,11712.316557312914,EIA-923,2007.0
+56475.0,Center Hybrid,1,Natural Gas Fired Combustion Turbine,CT,False,47.0,10500.0,default,2007.0
+56476.0,Gateway Generating Station,A,Natural Gas Fired Combined Cycle,CC,False,177.0,7225.8050336409415,EIA-923,2009.0
+56476.0,Gateway Generating Station,B,Natural Gas Fired Combined Cycle,CC,False,177.0,7225.8050336409415,EIA-923,2009.0
+56476.0,Gateway Generating Station,C,Natural Gas Fired Combined Cycle,CC,False,209.4,7225.8050336409415,EIA-923,2009.0
+56532.0,Colusa Generating Station,A,Natural Gas Fired Combined Cycle,CC,False,167.0,7650.504950913966,EIA-923,2010.0
+56532.0,Colusa Generating Station,B,Natural Gas Fired Combined Cycle,CC,False,167.0,7650.504950913966,EIA-923,2010.0
+56532.0,Colusa Generating Station,C,Natural Gas Fired Combined Cycle,CC,False,306.0,7650.504950913966,EIA-923,2010.0
+56639.0,Midway Peaking LLC,1,Natural Gas Fired Combustion Turbine,CT,False,55.6,11445.995885014085,EIA-923,2009.0
+56639.0,Midway Peaking LLC,2,Natural Gas Fired Combustion Turbine,CT,False,55.6,11445.995885014085,EIA-923,2009.0
+56803.0,Panoche Energy Center,1,Natural Gas Fired Combustion Turbine,CT,False,97.0,9258.719599766426,EIA-923,2009.0
+56803.0,Panoche Energy Center,2,Natural Gas Fired Combustion Turbine,CT,False,97.0,9258.719599766426,EIA-923,2009.0
+56803.0,Panoche Energy Center,3,Natural Gas Fired Combustion Turbine,CT,False,97.0,9258.719599766426,EIA-923,2009.0
+56803.0,Panoche Energy Center,4,Natural Gas Fired Combustion Turbine,CT,False,97.0,9258.719599766426,EIA-923,2009.0
+56914.0,Orange Grove Peaking Facility,CTG1,Natural Gas Fired Combustion Turbine,CT,False,49.1,10499.393049962215,EIA-923,2010.0
+56914.0,Orange Grove Peaking Facility,CTG2,Natural Gas Fired Combustion Turbine,CT,False,49.1,10499.393049962215,EIA-923,2010.0
+57001.0,El Cajon Energy Center,GEN1,Natural Gas Fired Combustion Turbine,CT,False,60.5,11303.160692664718,EIA-923,2010.0
+57027.0,Canyon Power Plant,CPP1,Natural Gas Fired Combustion Turbine,CT,False,49.4,10094.291501012676,EIA-923,2011.0
+57027.0,Canyon Power Plant,CPP2,Natural Gas Fired Combustion Turbine,CT,False,48.0,10094.291501012676,EIA-923,2011.0
+57027.0,Canyon Power Plant,CPP3,Natural Gas Fired Combustion Turbine,CT,False,48.0,10094.291501012676,EIA-923,2011.0
+57027.0,Canyon Power Plant,CPP4,Natural Gas Fired Combustion Turbine,CT,False,49.4,10094.291501012676,EIA-923,2011.0
+57122.0,UCI Facilities Management Central Plant,CTG1,Natural Gas Fired Combined Cycle,CC,True,13.5,7200.0,default,2007.0
+57122.0,UCI Facilities Management Central Plant,STG1,Natural Gas Fired Combined Cycle,CC,False,5.5,7200.0,default,2007.0
+57267.0,Marsh Landing Generating Station,1,Natural Gas Fired Combustion Turbine,CT,False,191.9,10500.0,default,2013.0
+57267.0,Marsh Landing Generating Station,2,Natural Gas Fired Combustion Turbine,CT,False,191.1,10500.0,default,2013.0
+57267.0,Marsh Landing Generating Station,3,Natural Gas Fired Combustion Turbine,CT,False,190.4,10500.0,default,2013.0
+57267.0,Marsh Landing Generating Station,4,Natural Gas Fired Combustion Turbine,CT,False,191.8,10500.0,default,2013.0
+57460.0,Caltech Central,CL00,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL01,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL02,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL03,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL04,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL05,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL06,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL07,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL08,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL09,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57460.0,Caltech Central,CL10,Other Natural Gas,FC,False,0.1,6851.986026652866,EIA-923,2010.0
+57482.0,"Sentinel Energy Center, LLC",CTG1,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG2,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG3,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG4,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG5,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG6,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG7,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57482.0,"Sentinel Energy Center, LLC",CTG8,Natural Gas Fired Combustion Turbine,CT,False,100.0,9731.954495496653,EIA-923,2013.0
+57483.0,Mariposa Energy Project,CTG1,Natural Gas Fired Combustion Turbine,CT,False,49.9,10303.003260683028,EIA-923,2012.0
+57483.0,Mariposa Energy Project,CTG2,Natural Gas Fired Combustion Turbine,CT,False,49.9,10303.003260683028,EIA-923,2012.0
+57483.0,Mariposa Energy Project,CTG3,Natural Gas Fired Combustion Turbine,CT,False,49.9,10303.003260683028,EIA-923,2012.0
+57483.0,Mariposa Energy Project,CTG4,Natural Gas Fired Combustion Turbine,CT,False,49.9,10303.003260683028,EIA-923,2012.0
+57515.0,Walnut Creek Energy Park,GT1,Natural Gas Fired Combustion Turbine,CT,False,100.1,9905.614735907679,EIA-923,2013.0
+57515.0,Walnut Creek Energy Park,GT2,Natural Gas Fired Combustion Turbine,CT,False,100.1,9905.614735907679,EIA-923,2013.0
+57515.0,Walnut Creek Energy Park,GT3,Natural Gas Fired Combustion Turbine,CT,False,100.1,9905.614735907679,EIA-923,2013.0
+57515.0,Walnut Creek Energy Park,GT4,Natural Gas Fired Combustion Turbine,CT,False,100.1,9905.614735907679,EIA-923,2013.0
+57515.0,Walnut Creek Energy Park,GT5,Natural Gas Fired Combustion Turbine,CT,False,100.1,9905.614735907679,EIA-923,2013.0
+57555.0,Pio Pico Energy Center,CTG1,Natural Gas Fired Combustion Turbine,CT,False,106.0,9565.572925178663,EIA-923,2016.0
+57555.0,Pio Pico Energy Center,CTG2,Natural Gas Fired Combustion Turbine,CT,False,106.0,9565.572925178663,EIA-923,2016.0
+57555.0,Pio Pico Energy Center,CTG3,Natural Gas Fired Combustion Turbine,CT,False,106.0,9565.572925178663,EIA-923,2016.0
+57564.0,Algonquin Power Sanger LLC,CTG,Natural Gas Fired Combined Cycle,CC,False,49.0,9098.536036036036,EIA-923,2007.0
+57564.0,Algonquin Power Sanger LLC,STG2,Natural Gas Fired Combined Cycle,CC,False,12.5,9098.536036036036,EIA-923,2012.0
+57573.0,CCCSD Wastewater Treatment Plnt,S188,Natural Gas Fired Combustion Turbine,CT,True,3.0,10500.0,default,1995.0
+57580.0,Broadridge Cogen,CG1,Natural Gas Internal Combustion Engine,IC,True,2.1,11336.762688614539,EIA-923,2008.0
+57580.0,Broadridge Cogen,CG2,Natural Gas Internal Combustion Engine,IC,True,2.1,11336.762688614539,EIA-923,2008.0
+57584.0,University of California San Diego Hybri,NT2,Natural Gas Fired Combined Cycle,CC,True,13.5,6451.826776603719,EIA-923,2001.0
+57584.0,University of California San Diego Hybri,ST1,Natural Gas Fired Combined Cycle,CC,True,13.5,6451.826776603719,EIA-923,2001.0
+57584.0,University of California San Diego Hybri,STG,Natural Gas Fired Combined Cycle,CC,True,3.0,6451.826776603719,EIA-923,2001.0
+57585.0,Oxnard Paper Mill,1,Natural Gas Fired Combustion Turbine,CT,True,29.0,10500.0,default,1986.0
+57715.0,Watkins Manufacturing Co.,GEN1,Natural Gas Internal Combustion Engine,IC,False,1.0,12856.087482444249,EIA-923,2001.0
+57715.0,Watkins Manufacturing Co.,GEN2,Natural Gas Internal Combustion Engine,IC,False,1.0,12856.087482444249,EIA-923,2001.0
+57809.0,Franklin Templeton San Mateo,FRK00,Other Natural Gas,FC,False,1.0,6815.500224315837,EIA-923,2011.0
+57901.0,El Segundo Energy Center LLC,5,Natural Gas Fired Combined Cycle,CC,False,195.0,7200.0,default,2013.0
+57901.0,El Segundo Energy Center LLC,6,Natural Gas Fired Combined Cycle,CC,False,60.0,7200.0,default,2013.0
+57901.0,El Segundo Energy Center LLC,7,Natural Gas Fired Combined Cycle,CC,False,195.0,7200.0,default,2013.0
+57901.0,El Segundo Energy Center LLC,8,Natural Gas Fired Combined Cycle,CC,False,60.0,7200.0,default,2013.0
+57977.0,High Sierra Cogeneration Plant,ENG1,Natural Gas Internal Combustion Engine,IC,True,2.8,9500.0,default,2010.0
+57977.0,High Sierra Cogeneration Plant,ENG2,Natural Gas Internal Combustion Engine,IC,True,2.8,9500.0,default,2010.0
+57978.0,Lodi Energy Center,CT1,Natural Gas Fired Combined Cycle,CC,False,178.0,7176.451322079126,EIA-923,2012.0
+57978.0,Lodi Energy Center,ST1,Natural Gas Fired Combined Cycle,CC,False,95.0,7176.451322079126,EIA-923,2012.0
+58056.0,"Irwindale Brew Yard, LLC",T100,Natural Gas Fired Combustion Turbine,CT,False,4.1,10500.0,default,2002.0
+58056.0,"Irwindale Brew Yard, LLC",T200,Natural Gas Fired Combustion Turbine,CT,False,4.1,10500.0,default,2002.0
+58100.0,Kern Oil & Refining Co,5900,Natural Gas Fired Combustion Turbine,CT,False,4.9,13440.599534342258,EIA-923,2002.0
+58122.0,Delano Energy Center,GEN1,Natural Gas Fired Combustion Turbine,CT,False,60.5,12439.009006261902,EIA-923,2013.0
+58128.0,Kaiser Downey,KRSO1,Other Natural Gas,FC,False,0.2,7000.119617224881,EIA-923,2012.0
+58128.0,Kaiser Downey,KRSO2,Other Natural Gas,FC,False,0.2,7000.119617224881,EIA-923,2012.0
+58128.0,Kaiser Downey,KRSO3,Other Natural Gas,FC,False,0.2,7000.119617224881,EIA-923,2012.0
+58128.0,Kaiser Downey,KRSO4,Other Natural Gas,FC,False,0.2,7000.119617224881,EIA-923,2012.0
+58128.0,Kaiser Downey,KRSO5,Other Natural Gas,FC,False,0.2,7000.119617224881,EIA-923,2012.0
+58132.0,Kaiser Ontario,KSRO1,Other Natural Gas,FC,False,0.2,6701.050992604127,EIA-923,2012.0
+58132.0,Kaiser Ontario,KSRO2,Other Natural Gas,FC,False,0.2,6701.050992604127,EIA-923,2012.0
+58132.0,Kaiser Ontario,KSRO3,Other Natural Gas,FC,False,0.2,6701.050992604127,EIA-923,2012.0
+58132.0,Kaiser Ontario,KSRO4,Other Natural Gas,FC,False,0.2,6701.050992604127,EIA-923,2012.0
+58132.0,Kaiser Ontario,KSRO5,Other Natural Gas,FC,False,0.2,6701.050992604127,EIA-923,2012.0
+58168.0,Energy Center,TURB1,Natural Gas Fired Combustion Turbine,CT,True,0.3,12339.163581818431,EIA-923,2019.0
+58168.0,Energy Center,TURB2,Natural Gas Fired Combustion Turbine,CT,True,0.3,12339.163581818431,EIA-923,2019.0
+58168.0,Energy Center,TURB3,Natural Gas Fired Combustion Turbine,CT,True,0.3,12339.163581818431,EIA-923,2019.0
+58169.0,CSUF Trigeneration,1,Natural Gas Fired Combustion Turbine,CT,True,4.3,10500.0,default,2010.0
+58190.0,Thomas M Knott Cogen Facility,CG,Natural Gas Fired Combustion Turbine,CT,False,1.2,10500.0,default,2003.0
+58198.0,Parnassus Central Utility Plant,GTG1,Natural Gas Fired Combined Cycle,CC,True,5.2,6252.226656704841,EIA-923,1996.0
+58198.0,Parnassus Central Utility Plant,GTG2,Natural Gas Fired Combined Cycle,CC,True,5.5,6252.226656704841,EIA-923,1996.0
+58198.0,Parnassus Central Utility Plant,STG1,Natural Gas Fired Combined Cycle,CC,True,1.8,6252.226656704841,EIA-923,1996.0
+58223.0,Hoag Hospital Cogen Plant,1,Natural Gas Internal Combustion Engine,IC,True,1.2,9500.0,default,2006.0
+58223.0,Hoag Hospital Cogen Plant,2,Natural Gas Internal Combustion Engine,IC,True,1.2,9500.0,default,2006.0
+58223.0,Hoag Hospital Cogen Plant,3,Natural Gas Internal Combustion Engine,IC,True,1.2,9500.0,default,2006.0
+58299.0,Xilinx San Jose,XLX01,Other Natural Gas,FC,False,1.0,6988.532923513418,EIA-923,2018.0
+58302.0,Life Technologies Carlsbad,LFT,Other Natural Gas,FC,False,1.0,7056.959813628421,EIA-923,2012.0
+58432.0,Glass House Camarillo Cultivation,COG1,Natural Gas Internal Combustion Engine,IC,True,4.4,9188.74353323643,EIA-923,2012.0
+58432.0,Glass House Camarillo Cultivation,COG2,Natural Gas Internal Combustion Engine,IC,True,4.4,9188.74353323643,EIA-923,2012.0
+58432.0,Glass House Camarillo Cultivation,COG3,Natural Gas Internal Combustion Engine,IC,True,4.4,9188.74353323643,EIA-923,2013.0
+58585.0,Sierra Nevada Brewing Co Hybrid,COGN,Natural Gas Fired Combustion Turbine,CT,True,1.7,10500.0,default,2016.0
+58607.0,One Market Plaza,1,Natural Gas Internal Combustion Engine,IC,True,0.5,9500.0,default,2003.0
+58607.0,One Market Plaza,2,Natural Gas Internal Combustion Engine,IC,True,0.5,9500.0,default,2003.0
+58607.0,One Market Plaza,3,Natural Gas Internal Combustion Engine,IC,True,0.5,9500.0,default,2003.0
+58619.0,Transamerica Pyramid,1,Natural Gas Internal Combustion Engine,IC,True,0.5,9500.0,default,2007.0
+58619.0,Transamerica Pyramid,2,Natural Gas Internal Combustion Engine,IC,True,0.5,9500.0,default,2007.0
+58625.0,Santa Rita Jail Hybrid,SRFC2,Other Natural Gas,FC,True,1.2,6430.346713060768,EIA-923,2017.0
+58914.0,MCAGCC Cogen Plant,CG1,Natural Gas Fired Combustion Turbine,CT,True,7.0,10500.0,default,2003.0
+58914.0,MCAGCC Cogen Plant,CG100,Natural Gas Fired Combustion Turbine,CT,True,4.6,10500.0,default,2014.0
+58914.0,MCAGCC Cogen Plant,CG200,Natural Gas Fired Combustion Turbine,CT,True,4.6,10500.0,default,2014.0
+59002.0,Carlsbad Energy Center,CEC 6,Natural Gas Fired Combustion Turbine,CT,False,105.5,10241.837834337754,EIA-923,2018.0
+59002.0,Carlsbad Energy Center,CEC 7,Natural Gas Fired Combustion Turbine,CT,False,105.5,10241.837834337754,EIA-923,2018.0
+59002.0,Carlsbad Energy Center,CEC 8,Natural Gas Fired Combustion Turbine,CT,False,105.5,10241.837834337754,EIA-923,2018.0
+59002.0,Carlsbad Energy Center,CEC 9,Natural Gas Fired Combustion Turbine,CT,False,105.5,10241.837834337754,EIA-923,2018.0
+59002.0,Carlsbad Energy Center,CEC10,Natural Gas Fired Combustion Turbine,CT,False,105.5,10241.837834337754,EIA-923,2018.0
+59279.0,Life Technologies - Pleasanton,LFT01,Other Natural Gas,FC,False,1.0,7170.954556383746,EIA-923,2013.0
+59280.0,Kellogg's - San Jose,KLG00,Other Natural Gas,FC,False,1.0,6906.444418358962,EIA-923,2013.0
+59395.0,City of Tulare Water Facility,MM26,Other Natural Gas,FC,False,2.8,7500.0,default,2018.0
+59458.0,W Plant,W-TG1,Natural Gas Fired Combustion Turbine,CT,True,4.0,10500.0,default,2005.0
+59802.0,Maxim,MXM00,Other Natural Gas,FC,False,1.0,6680.051813471502,EIA-923,2014.0
+59803.0,Pixar - Emeryville,PXR00,Other Natural Gas,FC,False,1.0,7019.669777458722,EIA-923,2014.0
+60223.0,Equinix San Jose,EQXOO,Other Natural Gas,FC,False,1.0,7500.0,default,2015.0
+60224.0,Intel Santa Clara,NTL00,Other Natural Gas,FC,False,1.0,7420.072727272727,EIA-923,2015.0
+60385.0,Santa Rita Jail Fuel Cell,MB-18,Other Natural Gas,FC,True,1.4,8303.595699987643,EIA-923,2016.0
+60698.0,Stanton Energy Reliability Center Hybrid,GT1,Natural Gas Fired Combustion Turbine,CT,False,70.5,10973.760932944606,EIA-923,2020.0
+60698.0,Stanton Energy Reliability Center Hybrid,GT2,Natural Gas Fired Combustion Turbine,CT,False,70.5,10973.760932944606,EIA-923,2020.0
+61153.0,AT&T Holger,AT057,Other Natural Gas,FC,False,1.3,7005.479452054795,EIA-923,2016.0
+61154.0,AT&T Anaheim,AT058,Other Natural Gas,FC,False,1.3,6608.520900321543,EIA-923,2016.0
+61754.0,SunSelect1,1,Natural Gas Internal Combustion Engine,IC,True,3.3,9500.0,default,2018.0
+61754.0,SunSelect1,2,Natural Gas Internal Combustion Engine,IC,True,3.3,9500.0,default,2018.0
+62115.0,AES Alamitos Energy Center,1A,Natural Gas Fired Combined Cycle,CC,False,194.0,6996.61862310549,EIA-923,2020.0
+62115.0,AES Alamitos Energy Center,1B,Natural Gas Fired Combined Cycle,CC,False,194.0,6996.61862310549,EIA-923,2020.0
+62115.0,AES Alamitos Energy Center,1S,Natural Gas Fired Combined Cycle,CC,False,215.0,6996.61862310549,EIA-923,2020.0
+62116.0,AES Huntington Beach Energy Project,1A,Natural Gas Fired Combined Cycle,CC,False,205.0,6912.5114881753,EIA-923,2020.0
+62116.0,AES Huntington Beach Energy Project,1B,Natural Gas Fired Combined Cycle,CC,False,205.0,6912.5114881753,EIA-923,2020.0
+62116.0,AES Huntington Beach Energy Project,1S,Natural Gas Fired Combined Cycle,CC,False,220.0,6912.5114881753,EIA-923,2020.0
+62176.0,Berry NMW Cogens,21Z,Natural Gas Fired Combustion Turbine,CT,True,5.0,12434.810193507454,EIA-923,2017.0
+62176.0,Berry NMW Cogens,PF,Natural Gas Fired Combustion Turbine,CT,True,5.0,12434.810193507454,EIA-923,2017.0
+62458.0,Ratkovich Alhambra,RAT00,Other Natural Gas,FC,False,1.0,7587.7821327206375,EIA-923,2018.0
+62459.0,Micro Santa Clara,SMC01,Other Natural Gas,FC,False,3.0,6900.1492717957,EIA-923,2018.0
+62573.0,ATT Kelvin,ATT56,Other Natural Gas,FC,False,1.0,7141.502079002079,EIA-923,2017.0
+62575.0,FLEX Gibraltar,FLX01,Other Natural Gas,FC,False,1.5,7263.376438486179,EIA-923,2017.0
+62671.0,Equinix Caspian Dr. Fuel Cell,EQX1A,Other Natural Gas,FC,False,2.0,7205.552396215685,EIA-923,2017.0
+62671.0,Equinix Caspian Dr. Fuel Cell,EQX1B,Other Natural Gas,FC,False,2.8,7205.552396215685,EIA-923,2017.0
+62697.0,Mission College Blvd. Fuel Cell,NTL3A,Other Natural Gas,FC,False,2.4,7742.834329139018,EIA-923,2017.0
+62697.0,Mission College Blvd. Fuel Cell,NTL3B,Other Natural Gas,FC,False,2.6,7742.834329139018,EIA-923,2017.0
+62698.0,Kaiser East La Palma Ave. Fuel Cell,KR059,Other Natural Gas,FC,False,2.2,7194.8461148933775,EIA-923,2017.0
+62699.0,Kaiser Deer Valley Rd. Fuel Cell,KSR24,Other Natural Gas,FC,False,1.4,7152.3678160919535,EIA-923,2017.0
+62700.0,Kaiser Owens Dr. Fuel Cell,KSR23,Other Natural Gas,FC,False,1.0,7204.726399595602,EIA-923,2017.0
+62701.0,Kaiser Napa Valley Corporate Dr Fuel Cel,KS18A,Other Natural Gas,FC,False,2.5,7082.888660851719,EIA-923,2017.0
+62701.0,Kaiser Napa Valley Corporate Dr Fuel Cel,KS18B,Other Natural Gas,FC,False,2.3,7082.888660851719,EIA-923,2017.0
+62702.0,Equinix Great Oaks Blvd. Fuel Cell,EQ14A,Other Natural Gas,FC,False,2.4,7358.807082945014,EIA-923,2017.0
+62702.0,Equinix Great Oaks Blvd. Fuel Cell,EQ14B,Other Natural Gas,FC,False,2.1,7358.807082945014,EIA-923,2017.0
+62703.0,Equinix Lundy Ave. Fuel Cell,EQ13A,Other Natural Gas,FC,False,1.8,7312.241508450842,EIA-923,2017.0
+62703.0,Equinix Lundy Ave. Fuel Cell,EQ13B,Other Natural Gas,FC,False,2.0,7312.241508450842,EIA-923,2017.0
+62703.0,Equinix Lundy Ave. Fuel Cell,EQX05,Other Natural Gas,FC,False,1.1,7312.241508450842,EIA-923,2019.0
+62704.0,Equinix Douglas St. Fuel Cell,EQX09,Other Natural Gas,FC,False,1.0,7263.310745401743,EIA-923,2017.0
+62704.0,Equinix Douglas St. Fuel Cell,EQX95,Other Natural Gas,FC,False,1.0,7263.310745401743,EIA-923,2017.0
+62705.0,Equinix Maple Ave. Fuel Cell,EQX08,Other Natural Gas,FC,False,2.0,7212.28421315987,EIA-923,2017.0
+63439.0,"Central CA Fuel Cell 1, LLC",CCFC1,Other Natural Gas,FC,True,2.8,7500.0,default,2018.0
+63603.0,Illumina Way SD,ILM01,Other Natural Gas,FC,False,3.5,6987.873947139123,EIA-923,2019.0
+63605.0,ATT North Watney,ATT35,Other Natural Gas,FC,False,2.0,6951.144314004506,EIA-923,2019.0
+63638.0,Tracy 210,CTC13,Other Natural Gas,FC,False,2.6,7500.0,default,2019.0
+63699.0,AGT000 Stevens Creek Fuel Cell,AGT0A,Other Natural Gas,FC,False,1.2,7344.028008953682,EIA-923,2018.0
+63699.0,AGT000 Stevens Creek Fuel Cell,AGT0B,Other Natural Gas,FC,False,1.0,7344.028008953682,EIA-923,2018.0
+63701.0,CST001 McCarthy Fuel Cell,CST1A,Other Natural Gas,FC,False,0.9,7198.685822474663,EIA-923,2019.0
+63701.0,CST001 McCarthy Fuel Cell,CST1B,Other Natural Gas,FC,False,0.3,7198.685822474663,EIA-923,2019.0
+63704.0,EQX010 Great Oaks Fuel Cell,EQ10A,Other Natural Gas,FC,False,1.2,7078.318219291014,EIA-923,2019.0
+63704.0,EQX010 Great Oaks Fuel Cell,EQ10B,Other Natural Gas,FC,False,1.2,7078.318219291014,EIA-923,2019.0
+63705.0,EQX011 Duane Fuel Cell,EQ11A,Other Natural Gas,FC,False,2.0,7520.773845808336,EIA-923,2018.0
+63705.0,EQX011 Duane Fuel Cell,EQ11B,Other Natural Gas,FC,False,1.4,7520.773845808336,EIA-923,2018.0
+63705.0,EQX011 Duane Fuel Cell,EQ11C,Other Natural Gas,FC,False,1.8,7520.773845808336,EIA-923,2018.0
+63708.0,EQX015 Great Oaks Fuel Cell,EQ15A,Other Natural Gas,FC,False,2.0,6981.11507898208,EIA-923,2018.0
+63708.0,EQX015 Great Oaks Fuel Cell,EQ15B,Other Natural Gas,FC,False,2.0,6981.11507898208,EIA-923,2018.0
+63711.0,JSR000 N Mathilda Fuel Cell,JSR00,Other Natural Gas,FC,False,1.1,7597.196900638104,EIA-923,2019.0
+63712.0,KSR028 Merced Fuel Cell,KSR28,Other Natural Gas,FC,False,2.0,7120.896522321701,EIA-923,2018.0
+63714.0,GEN005 Antibody Fuel Cell,GEN05,Other Natural Gas,FC,False,2.5,7197.76215161936,EIA-923,2019.0
+63715.0,SCU000 El Camino Real Fuel Cell,SCU00,Other Natural Gas,FC,False,1.5,7133.2408616187995,EIA-923,2018.0
+63716.0,KSR053 Cantara Fuel Cell,KSR53,Other Natural Gas,FC,False,1.6,7109.861869579184,EIA-923,2018.0
+63717.0,TLR000 Hansen Fuel Cell,TLR0A,Other Natural Gas,FC,False,1.0,7141.865029439887,EIA-923,2018.0
+63717.0,TLR000 Hansen Fuel Cell,TLR0B,Other Natural Gas,FC,False,1.5,7141.865029439887,EIA-923,2019.0
+63717.0,TLR000 Hansen Fuel Cell,TLR0C,Other Natural Gas,FC,False,0.5,7141.865029439887,EIA-923,2019.0
+65191.0,University of San Diego,USD00,Other Natural Gas,FC,False,1.0,7093.879132231405,EIA-923,2016.0
+65193.0,CalTech - Pasadena (PPA),CLT05,Other Natural Gas,FC,False,1.0,7457.8365177417045,EIA-923,2016.0
+65196.0,SCC - San Jose,SCC02,Other Natural Gas,FC,False,1.0,7363.7569647121245,EIA-923,2014.0
+65199.0,Keysight - Santa Rosa,KST00,Other Natural Gas,FC,False,4.5,7462.172197725691,EIA-923,2018.0
+65200.0,DirecTV - Los Angeles,DTV02,Other Natural Gas,FC,False,1.0,7163.77139979859,EIA-923,2016.0
+65204.0,AT&T - Redwood City,ATT95,Other Natural Gas,FC,False,1.0,8048.893647394719,EIA-923,2013.0
+65205.0,AT&T - Gardena,ATT26,Other Natural Gas,FC,False,1.0,7270.713279549238,EIA-923,2013.0
+65206.0,AT&T - Hawthorne,ATT58,Other Natural Gas,FC,False,1.0,6955.6580347641,EIA-923,2016.0
+65208.0,AT&T - Hayward,ATA17,Other Natural Gas,FC,False,1.0,6959.941829719724,EIA-923,2016.0
+65210.0,Enloe Medical - Chico,ENL00,Other Natural Gas,FC,False,1.7,6956.148188878961,EIA-923,2021.0
+65211.0,Comcast - Universal City,CMC04,Other Natural Gas,FC,False,1.0,8109.603035610041,EIA-923,2021.0
+65360.0,AT&T - San Diego Trade Street,ATA02,Other Natural Gas,FC,False,1.0,9387.15644820296,EIA-923,2016.0
+65361.0,CalTech - Pasadena Wilson Ave,CLT30,Other Natural Gas,FC,False,2.2,7099.443969204448,EIA-923,2019.0
+66142.0,Kaiser - Harbor City,KSR48,Other Natural Gas,FC,False,2.1,7201.605117064929,EIA-923,2019.0
+66143.0,San Diego Community College,SDC01,Other Natural Gas,FC,False,1.0,6775.320970042796,EIA-923,2020.0
+66145.0,Life Technologies - Fremont,TMF06,Other Natural Gas,FC,False,1.3,7056.107201388219,EIA-923,2020.0
+66146.0,Kaiser - LA,KSR40,Other Natural Gas,FC,False,4.5,7500.0,default,2020.0
+66148.0,Kaiser - Woodland Hills,KSR55,Other Natural Gas,FC,False,3.1,7034.941920861272,EIA-923,2019.0
+66456.0,Anheuser Busch - Fairfield,ANB00,Other Natural Gas,FC,False,2.6,7012.846227316141,EIA-923,2022.0
+66458.0,Redlands Community Hospital,RCH00,Other Natural Gas,FC,False,1.1,7164.558431008472,EIA-923,2021.0
+66459.0,Taylor Farms - Schilling Place,TLR01,Other Natural Gas,FC,False,1.0,6917.9095279181565,EIA-923,2019.0
+66472.0,San Manuel Central Plant Cogens,CGEN1,Natural Gas Internal Combustion Engine,IC,True,2.5,10016.957605985037,EIA-923,2021.0
+66472.0,San Manuel Central Plant Cogens,CGEN2,Natural Gas Internal Combustion Engine,IC,True,2.5,10016.957605985037,EIA-923,2021.0
+66638.0,Enchanted Rock Lodi,LODI,Natural Gas Internal Combustion Engine,IC,False,48.0,9500.0,default,2024.0
+69191.0,"GreenStruxure REP009, LLC",GEN,Natural Gas Internal Combustion Engine,IC,False,1.4,9500.0,default,2023.0
