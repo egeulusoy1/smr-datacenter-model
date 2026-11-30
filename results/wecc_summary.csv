@@ -1,0 +1,4 @@
+case,data_center_mw,avg_price | SF Bay Area,avg_price | Rest of N. California,avg_price | SCE / SDG&E,avg_price | LADWP (Los Angeles),avg_price | California,avg_price | Metcalf,cost_to_other_CA_customers_musd,normal_hours,avg_price_change_normal_hours,cost_to_other_CA_customers_normal_hours_musd,hours_with_customers_cut,customer_load_cut_mwh,data_center_served_pct,hours_data_center_not_fully_served,max_data_center_unserved_mw,extra_co2_million_tons,hours_imports_off_target
+Today,0.0,39.63,40.16,39.65,36.62,40.1,39.78,0.0,8760,0.0,0.0,0,0.0,,0,0.0,0.0,0
++300 MW at Metcalf (San Jose),300.0,40.45,40.94,40.31,37.24,40.84,40.57,171.89,8760,0.74,171.89,0,0.0,100.0,0,0.0,0.81,0
++12.7 GW across PG&E,12700.0,447.2,251.96,72.82,51.5,204.24,253.82,38099.59,3,30.06,1.22,0,0.0,96.0,8757,5044.87,47.02,209

@@ -1,0 +1,47 @@
+name,region,data_center_mw,unserved_mwh,served_pct
+POTRERO,SF Bay Area,194.0,835079.7,50.8
+VACA-DIX,Rest of N. California,269.5,769393.8,67.4
+MARTIN,SF Bay Area,251.2,614342.9,72.1
+LAKEVILE,Rest of N. California,206.2,414804.3,77.0
+FULTON,Rest of N. California,506.6,534905.2,87.9
+TESLA,Rest of N. California,323.4,320452.6,88.7
+C.COSTA,SF Bay Area,374.8,319836.2,90.3
+PITSBURG,SF Bay Area,542.0,217355.8,95.4
+IGNACIO,Rest of N. California,184.6,66331.6,95.9
+SOBRANTE,SF Bay Area,442.6,107111.8,97.2
+CORTINA,Rest of N. California,196.0,37966.2,97.8
+MORAGA,SF Bay Area,475.1,79034.7,98.1
+MARTIN,SF Bay Area,129.2,16056.3,98.6
+TABLE MT,Rest of N. California,205.4,17139.6,99.0
+RAVENSWD,SF Bay Area,348.8,27449.9,99.1
+ROUND MT,Rest of N. California,122.3,7754.4,99.3
+EMBRCDRD,SF Bay Area,276.6,10725.2,99.6
+HUMBOLDT,Rest of N. California,85.0,2820.4,99.6
+MOSSLAND,Rest of N. California,258.8,7385.4,99.7
+SANMATEO,SF Bay Area,340.1,9078.5,99.7
+GOLDHILL,Rest of N. California,267.1,6038.5,99.7
+BELLOTA,Rest of N. California,373.9,8336.0,99.7
+COTWDPGE,Rest of N. California,189.0,4203.6,99.7
+GLENN,Rest of N. California,141.4,1622.5,99.9
+GATES,Rest of N. California,181.3,1756.0,99.9
+NEWARK,SF Bay Area,532.6,4703.9,99.9
+PALERMO,Rest of N. California,149.5,1110.9,99.9
+LOGAN CR,Rest of N. California,125.6,918.7,99.9
+LOSBANOS,Rest of N. California,193.1,807.9,100.0
+GREGG,Rest of N. California,452.0,648.0,100.0
+WILSON,Rest of N. California,363.8,271.1,100.0
+MC CALL,Rest of N. California,418.2,104.0,100.0
+BRIGHTON,Rest of N. California,162.3,0.0,100.0
+COLGATE,Rest of N. California,138.6,0.0,100.0
+MOSSLAND,Rest of N. California,124.0,0.0,100.0
+TESLA,Rest of N. California,172.8,0.0,100.0
+MORROBAY,Rest of N. California,234.7,0.0,100.0
+SUMMIT,Outside California,257.0,0.0,100.0
+DIABLO,Rest of N. California,155.0,0.0,100.0
+MIDWAY,Rest of N. California,404.8,0.0,100.0
+PANOCHE,Rest of N. California,355.4,0.0,100.0
+JEFFERSN,SF Bay Area,279.9,0.0,100.0
+METCALF,SF Bay Area,506.9,0.0,100.0
+MONTAVIS,SF Bay Area,432.4,0.0,100.0
+RIO OSO,Rest of N. California,139.8,0.0,100.0
+RIO OSO,Rest of N. California,216.7,0.0,100.0

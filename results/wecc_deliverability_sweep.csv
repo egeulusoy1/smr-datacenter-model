@@ -1,0 +1,14 @@
+where,size_gw,energy_delivered_pct,hours_fully_served,max_shortfall_gw
+All at Metcalf (San Jose),0.3,100.0,8760,0.0
+All at Metcalf (San Jose),1.0,100.0,8760,0.0
+All at Metcalf (San Jose),2.0,100.0,8760,0.0
+All at Metcalf (San Jose),4.0,99.97,8715,0.74
+All at Metcalf (San Jose),6.0,97.37,6356,2.74
+All at Metcalf (San Jose),9.0,67.59,0,5.74
+All at Metcalf (San Jose),12.7,47.9,0,9.44
+Spread across PG&E,1.0,100.0,8758,0.01
+Spread across PG&E,2.0,100.0,8744,0.04
+Spread across PG&E,4.0,99.98,8536,0.11
+Spread across PG&E,6.0,99.91,7789,0.56
+Spread across PG&E,9.0,99.3,3327,2.36
+Spread across PG&E,12.7,96.0,3,5.04

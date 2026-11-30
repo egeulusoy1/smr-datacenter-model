@@ -1,0 +1,3 @@
+hub,days,actual_avg,model_avg,correlation
+NP15,91.0,42.44,37.44,0.62
+SP15,226.0,28.66,35.18,0.64
